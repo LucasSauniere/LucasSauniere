@@ -9,7 +9,7 @@ In my PhD at Aix-Marseille Université and CPPM, I worked on this question for E
 1. **Simulate the optics.** [PSFCraft](https://github.com/LucasSauniere/PSFCraft) generates synthetic PSFs with configurable telescope apertures and Zernike wavefront aberrations.
 2. **Estimate aberrations on simulations.** [PSFZerNet](https://github.com/LucasSauniere/PSFZerNet) is my first machine-learning prototype for predicting Zernike coefficients from PSF images.
 3. **Work with noisy images.** [SPREAD](https://github.com/LucasSauniere/SPREAD) combines convolutional neural networks and diffusion models for aberration estimation and PSF reconstruction.
-4. **Analyze flight observations.** [Euclid Defocus](https://github.com/LucasSauniere/Euclid_Defocus_SPREAD) extracts stellar PSFs from NISP commissioning exposures, prepares inputs for SPREAD, and compares focus estimates across detectors.
+4. **Measure focus in flight.** I built [Euclid Defocus](https://github.com/LucasSauniere/Euclid_Defocus_SPREAD) to cross-match stellar detections with Gaia, extract PSFs from Euclid NISP commissioning exposures, and analyze SPREAD’s predictions across detectors.
 
 [Academic website](https://lucassauniere.github.io/) · [PhD defense and resources](https://github.com/LucasSauniere/phd) · [LinkedIn](https://www.linkedin.com/in/lucas-sauniere-27a40b173/)
 
@@ -20,9 +20,10 @@ In my PhD at Aix-Marseille Université and CPPM, I worked on this question for E
 
 ## Skills and tools
 
-- **Optical simulation** with Fourier optics, Zernike wavefront models, PSF modeling, and POPPY.
-- **Scientific image processing** with Python, NumPy, SciPy, Astropy, and Photutils.
-- **Machine learning for inverse problems** with PyTorch, scikit-learn, convolutional neural networks, and diffusion models.
+- **Optics and space instrumentation.** Fourier optics, PSF simulation with POPPY, Zernike wavefront models, and in-flight focus measurements.
+- **Astronomical data processing.** I’ve worked with Euclid and Gaia data. My experience includes FITS image reduction, detector calibration, astrometry, source extraction, photometry, and spectroscopy.
+- **Machine learning.** I develop models in PyTorch and run training on CUDA GPUs using Slurm and `tmux`. My earlier models used TensorFlow and Keras. I’m learning JAX.
+- **Python software.** I build and document research packages and command-line workflows.
 
 <details>
 <summary>Full tools and technologies list</summary>
