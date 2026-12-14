@@ -1,8 +1,8 @@
 # Lucas Saunière
 
-**Optical instrumentation · Computational imaging · Machine learning**
+**Image processing · Machine learning development · Optics and space instrumentation**
 
-I hold a PhD in optics, photonics, and image processing from Aix-Marseille Université. At CPPM, my research focused on characterizing the optical response of Euclid’s Near-Infrared Spectrometer and Photometer (NISP) using stellar point spread functions (PSFs). My work combines Fourier optics, Zernike wavefront models, and machine learning for scientific inverse problems.
+I hold a PhD in optics, photonics, and image processing from Aix-Marseille Université. At CPPM, my research focused on characterizing the optical response of Euclid’s Near-Infrared Spectrometer and Photometer (NISP) using stellar point spread functions (PSFs). I developed Python software to model PSFs, infer wavefront aberrations, and measure focus from in-flight commissioning observations.
 
 [Academic website](https://lucassauniere.github.io/) · [CV](https://lucassauniere.github.io/cv/) · [Publications](https://lucassauniere.github.io/publications/) · [LinkedIn](https://www.linkedin.com/in/lucas-sauniere-27a40b173/)
 
@@ -22,9 +22,10 @@ I hold a PhD in optics, photonics, and image processing from Aix-Marseille Unive
 
 ## Skills and tools
 
-- **Optical instrumentation and calibration** · Fourier optics, wavefront aberration modeling, PSF simulation, and focus analysis.
-- **Scientific imaging and data analysis** · Python, NumPy, SciPy, Astropy, Photutils, and Matplotlib.
-- **Machine learning for inverse problems** · PyTorch, scikit-learn, convolutional neural networks, and diffusion models.
+- **Optics and space instrumentation.** Fourier optics, Zernike wavefront modeling, PSF simulation, and focus measurements using Euclid’s in-flight NISP commissioning data.
+- **Astronomical image processing.** I’ve worked with Euclid and Gaia data. My experience includes FITS reduction, detector calibration, astrometry, source extraction, photometry, and spectroscopy, using tools such as Astropy and Photutils.
+- **Machine learning development.** I currently use PyTorch, with earlier experience in TensorFlow and Keras. My research has used convolutional neural networks and diffusion models. I’m learning JAX.
+- **Scientific software and computing.** I build Python packages, command-line tools, and documentation, and run GPU workloads with CUDA, Slurm, and `tmux`.
 
 <details>
 <summary>Full tools and technologies list</summary>
@@ -46,6 +47,11 @@ I hold a PhD in optics, photonics, and image processing from Aix-Marseille Unive
 ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 </details>
+
+## Teaching and outreach
+
+- **Python at Polytech.** I taught second-year students in the integrated preparatory program, from programming fundamentals through object-oriented programming.
+- **Astrophotography.** I taught image post-processing through my school’s astronomy association and plan to share selected images on my personal site.
 
 ## Collaboration
 
