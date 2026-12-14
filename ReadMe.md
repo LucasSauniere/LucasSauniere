@@ -1,6 +1,6 @@
 # Lucas Saunière
 
-I work on astronomical instrumentation, scientific imaging, and machine learning. For my PhD at Aix-Marseille Université, I used images of stars to study optical aberrations in Euclid’s near-infrared instrument, NISP.
+I build software for image processing, machine learning, and space instrumentation. During my PhD at Aix-Marseille Université, I used stellar images from Euclid’s in-flight commissioning to study optical aberrations and measure focus for its near-infrared instrument, NISP.
 
 [Academic website](https://lucassauniere.github.io/) · [PhD defense and resources](https://github.com/LucasSauniere/phd) · [LinkedIn](https://www.linkedin.com/in/lucas-sauniere-27a40b173/)
 
@@ -13,7 +13,9 @@ I work on astronomical instrumentation, scientific imaging, and machine learning
 
 ## Skills
 
-Fourier optics · PSF modeling · astronomical image analysis · Python · NumPy · SciPy · PyTorch
+Image processing · Fourier optics · Python software development · PyTorch · CUDA and Slurm
+
+I started with TensorFlow and Keras, now use PyTorch, and am learning JAX.
 
 <details>
 <summary>Full tools and technologies list</summary>
