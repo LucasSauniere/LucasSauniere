@@ -6,8 +6,7 @@
 
 *Simulated point spread functions from PSFCraft. Different wavefront aberrations shift or reshape the image of a point source.*
 
-My PhD at Aix-Marseille Université and CPPM combined optical simulation and machine learning to infer wavefront aberrations for Euclid’s near-infrared instrument, NISP.
-
+My PhD at Aix-Marseille Université and CPPM combined optical simulation and machine learning to infer wavefront aberrations for Euclid’s near-infrared instrument, NISP. I also measured focus using the instrument’s in-flight commissioning observations.
 
 [Generate your own PSF with the PSFCraft quick start](https://github.com/LucasSauniere/PSFCraft#quick-start)
 
@@ -22,7 +21,9 @@ My PhD at Aix-Marseille Université and CPPM combined optical simulation and mac
 
 ## Skills and tools
 
-Fourier optics · Zernike wavefront modeling · astronomical image analysis
+Astronomical image processing · Fourier optics · Python software development
+
+I develop models in PyTorch and run GPU jobs with CUDA and Slurm. I previously used TensorFlow and Keras and am now learning JAX.
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
@@ -46,3 +47,7 @@ Fourier optics · Zernike wavefront modeling · astronomical image analysis
 ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 </details>
+
+## Teaching and astrophotography
+
+I taught Python at Polytech, from the basics through object-oriented programming. I also taught astrophotography post-processing through my school’s astronomy association. I plan to share some of my own astrophotography on my [personal site](https://lucassauniere.github.io/).
